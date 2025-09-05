@@ -1,0 +1,12 @@
+#Yulin W
+#9/05/2025
+
+
+def main():
+    user_input = input("Enter text: ")
+    chars = [c for c in user_input if c != ' ']
+    sorted_chars = sorted(chars)
+    print(''.join(sorted_chars))
+
+if __name__ == "__main__":
+    main()
